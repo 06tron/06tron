@@ -1,0 +1,49 @@
+canvas {
+	--border-color: #F006;
+	--border-width: 3px;
+	background-color: var(--border-color);
+	border: var(--border-width) solid var(--border-color);
+	image-rendering: pixelated;
+	width: calc(100% - 2 * var(--border-width));
+}
+
+code {
+	background-color: #AAA3;
+	padding: 2px;
+}
+
+figcaption {
+	font-family: monospace;
+}
+
+figure {
+	margin: 9px auto;
+	max-width: 50rem;
+}
+
+h1 {
+	font-size: x-large;
+}
+
+input {
+	margin-right: 0.5rem;
+}
+
+label {
+  flex: 1 1 5rem;
+	white-space: nowrap;
+	margin: 0px 1rem
+}
+
+main {
+	max-width: 60rem;
+}
+
+nav {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+figcaption, h1, nav {
+	text-align: center;
+}
