@@ -41,3 +41,6 @@ pre.c::after {
 main {
 	background: linear-gradient(transparent 30px, #F002 30px);
 }
+pre { /* useful in at least one older browser */
+	white-space: nowrap;
+}

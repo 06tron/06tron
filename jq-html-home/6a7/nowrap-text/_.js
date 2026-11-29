@@ -1,4 +1,4 @@
-//<![CDATA[
+// <![CDATA[
 
 // cssDL: (...rules: CSSStyleRule[]) => HTMLDListElement
 function cssDL(...rules) {
@@ -30,10 +30,14 @@ function propertyNames(rule) {
 	// Array.from(rule.style) doesn't include shorthand properties
 }
 
+try {
 const rules = document.querySelector("style").sheet.cssRules;
 document.getElementById("after_general_css").before(cssDL(rules[0], rules[1], rules[2]));
 document.getElementById("after_pre_a_css").before(cssDL(rules[3]));
 document.getElementById("after_pre_b_css").before(cssDL(rules[4]));
 document.getElementById("after_pre_c_css").before(cssDL(rules[5], rules[6]));
+} catch (ex) {
+	document.querySelector("h1").textContent = ex.message;
+}
 
-//]]>
+// ]]>
