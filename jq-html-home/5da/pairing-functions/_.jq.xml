@@ -1,5 +1,6 @@
 { name: "Pairing Functions"
 
-, main: "<h1>Pairing Functions</h1><nav></nav><figure><canvas
+, main: "<hgroup><h1>Pairing Functions</h1><p>(Bijections from nonnegative integer pairs to nonnegative integers. See <a
+href='https://en.wikipedia.org/wiki/Pairing_function'>more on Wikipedia</a>.)</p></hgroup><nav></nav><figure><canvas
 height='80'
 width='120'></canvas><figcaption></figcaption></figure><p>Pixel coordinates are input into the pairing function, and the black streak moves along the outputs in ascending order. Use the browser console to set <code>pairings['Custom']</code> to a function of type <code>(n: number, k: number) => number</code> (negative outputs become transparent pixels). You can also modify <code>canvas.height</code>, <code>canvas.width</code>, the <code>d</code> variable for duration, and the <code>w</code> variable for wavelength.</p>" }

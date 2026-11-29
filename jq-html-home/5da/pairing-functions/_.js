@@ -55,7 +55,6 @@ function pixelIds(pairId) {
 }
 
 const ctx = canvas.getContext("2d");
-const p = document.querySelector("p");
 let pixelData = new Uint8ClampedArray(rows * cols * 4);
 let idTable;
 

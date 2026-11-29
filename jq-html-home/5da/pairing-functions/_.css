@@ -23,6 +23,11 @@ figure {
 
 h1 {
 	font-size: x-large;
+	margin-bottom: 0px;
+}
+
+hgroup > p {
+	margin-top: 0px;
 }
 
 input {
@@ -44,6 +49,6 @@ nav {
 	flex-wrap: wrap;
 }
 
-figcaption, h1, nav {
+figcaption, hgroup, nav {
 	text-align: center;
 }
