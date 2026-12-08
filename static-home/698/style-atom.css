@@ -3,7 +3,7 @@
 @namespace about "https://6t.lt/about";
 
 *, about|* {
-  display: block;
+	display: block;
 }
 
 feed {
@@ -14,9 +14,9 @@ feed {
 	color-scheme: dark light;
 	counter-reset: note-indicator note-text;
 	font-family: "Avenir", "Segoe UI", sans-serif;
-  margin: var(--text-margin);
-  max-width: var(--max-feed-width);
-  overflow-wrap: break-word;
+	margin: var(--text-margin);
+	max-width: var(--max-feed-width);
+	overflow-wrap: break-word;
 	overflow-x: hidden;
 }
 feed > title {
@@ -25,7 +25,7 @@ feed > title {
 }
 
 entry {
-  margin-top: 1in;
+	margin-top: 1in;
 }
 entry > title {
 	font-size: x-large;
