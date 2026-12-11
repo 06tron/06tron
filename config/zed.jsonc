@@ -1,0 +1,18 @@
+{
+	"buffer_font_family":"Cascadia Mono",
+	"experimental.theme_overrides":{
+		"editor.invisible":"#999"
+	},
+	"hard_tabs":true,
+	"lsp_document_colors":"none",
+	"show_whitespaces":"all",
+	"telemetry":{
+		"diagnostics":false,
+		"metrics":false
+	},
+	"whitespace_map":{
+		"space":"␠",
+		"tab":" "
+	},
+	"wrap_guides":[32,72,100]
+}
