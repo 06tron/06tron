@@ -6,6 +6,7 @@
 	"hard_tabs":true,
 	"lsp_document_colors":"none",
 	"show_whitespaces":"all",
+	"suggest_extensions":false,
 	"telemetry":{
 		"diagnostics":false,
 		"metrics":false
