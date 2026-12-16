@@ -1,19 +1,36 @@
+// ln -f ~/.config/zed/settings.json ~/Repositories/main/config/zed.jsonc
 {
 	"buffer_font_family":"Cascadia Mono",
 	"experimental.theme_overrides":{
-		"editor.invisible":"#999"
+		"editor.invisible":"#FFF",
+		"syntax":{
+			"comment":{
+				"color":"#F77",
+				"font_style":"italic"
+			}
+		}
 	},
+	"granted_extension_capabilities": [],
 	"hard_tabs":true,
+	"languages":{
+		"JSONC":{
+			"tab_size":2
+		}
+	},
 	"lsp_document_colors":"none",
 	"show_whitespaces":"all",
 	"suggest_extensions":false,
+	"tab_size":8,
 	"telemetry":{
 		"diagnostics":false,
 		"metrics":false
 	},
+	"theme":"Ayu Dark",
+	"use_autoclose":false,
 	"whitespace_map":{
 		"space":"␠",
 		"tab":" "
 	},
-	"wrap_guides":[32,72,100]
+	"wrap_guides":[32,72,100],
+	"$schema":"zed://schemas/settings"
 }
