@@ -10,11 +10,27 @@
 			}
 		}
 	},
-	"granted_extension_capabilities": [],
+	"granted_extension_capabilities":[],
 	"hard_tabs":true,
 	"languages":{
 		"JSONC":{
 			"tab_size":2
+		}
+	},
+	"lsp":{
+		"json-language-server":{
+			"settings":{
+				"json":{
+					"schemas":[
+						{
+							"fileMatch":[
+								"zed.jsonc"
+							],
+							"url":"zed://schemas/settings"
+						}
+					]
+				}
+			}
 		}
 	},
 	"lsp_document_colors":"none",
@@ -31,6 +47,9 @@
 		"space":"␠",
 		"tab":" "
 	},
-	"wrap_guides":[32,72,100],
-	"$schema":"zed://schemas/settings"
+	"wrap_guides":[
+		32,
+		72,
+		100
+	]
 }
