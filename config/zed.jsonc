@@ -1,6 +1,6 @@
 // ln -f ~/.config/zed/settings.json ~/Repositories/main/config/zed.jsonc
 {
-	"buffer_font_family":"Cascadia Mono",
+	"buffer_font_family":"Cascadia Mono", // ExtraLight
 	"experimental.theme_overrides":{
 		"editor.invisible":"#FFF",
 		"syntax":{
@@ -9,6 +9,12 @@
 				"font_style":"italic"
 			}
 		}
+	},
+	"file_types":{
+		"HTML":[
+			"atom",
+			"xml"
+		]
 	},
 	"granted_extension_capabilities":[],
 	"hard_tabs":true,

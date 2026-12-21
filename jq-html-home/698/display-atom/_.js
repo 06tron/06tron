@@ -1,4 +1,4 @@
-const main = document.querySelector("body > main");
+const main = document.querySelector(":root > body > main");
 
 function display(feedElement) {
 	try {
@@ -21,3 +21,6 @@ function load(feedURL = "https://home.6t.lt/atom.xml") {
 }
 
 load();
+console.log(`Call 'load' to display another feed. Example:
+load("https://home.6t.lt/677/test-internal-entity.atom")
+The specified resource should be XML with a CORS policy allowing [${location.origin}].`);
