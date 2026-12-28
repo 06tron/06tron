@@ -2,10 +2,13 @@ const main = document.querySelector(":root > body > main");
 
 function display(feedElement) {
 	try {
-		feedElement.querySelectorAll("[type='html']").forEach(a => {
+		feedElement.querySelectorAll("[type='html']").forEach(text => {
 			const div = document.createElement("div");
-			Document.parseHTMLUnsafe(a.textContent).body.childNodes.forEach(div.appendChild, div);
-			a.replaceChildren(div);
+			const parsed = Document.parseHTMLUnsafe(text.textContent).body;
+			while (parsed.hasChildNodes()) {
+				div.appendChild(parsed.firstChild);
+			}
+			text.replaceChildren(div);
 		});
 		main.replaceChildren(feedElement);
 	} catch (ex) {

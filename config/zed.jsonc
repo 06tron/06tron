@@ -13,6 +13,8 @@
 	"file_types":{
 		"HTML":[
 			"atom",
+			"xht",
+			"xhtml",
 			"xml"
 		]
 	},
@@ -21,6 +23,9 @@
 	"languages":{
 		"JSONC":{
 			"tab_size":2
+		},
+		"TypeScript":{
+			"use_on_type_format":false
 		}
 	},
 	"lsp":{
