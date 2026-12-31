@@ -25,11 +25,14 @@ u {
 	display: inline;
 }
 u.h {
-	background-color: #5cb1cd80; /* LightBlue @ A=80 */
+	background-color: LightBlue;
+	color: Black;
 }
 u.x {
-	background-color: #e1020280; /* LightCoral @ A=80 */
+	background-color: #2E5967;
+	color: White;
 }
 u.p:not(.h, .x) {
-	background-color: #b180b180; /* Thistle @ A=80 */
+	background-color: Purple;
+	color: White;
 }
