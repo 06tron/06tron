@@ -11,6 +11,9 @@ function display(feedElement) {
 			text.replaceChildren(div);
 		});
 		main.replaceChildren(feedElement);
+		if (location.hash) {
+			document.querySelector(decodeURIComponent(location.hash))?.scrollIntoView();
+		}
 	} catch (ex) {
 		main.textContent = ex.message;
 	}
@@ -23,7 +26,8 @@ function load(feedURL = "https://home.6t.lt/atom.xml") {
 	req.send();
 }
 
-load();
+load(location.search ? decodeURIComponent(location.search.slice(1)) : undefined);
+
 console.log(`Call 'load' to display another feed. Example:
 load("https://home.6t.lt/677/test-internal-entity.atom")
-The specified resource should be XML with a CORS policy allowing [${location.origin}].`);
+The specified resource should be XML with a CORS policy allowing [${origin}].`);
