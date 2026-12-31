@@ -2,8 +2,8 @@
 version='1.0'
 encoding='utf-8'?><?xml-stylesheet
 href='data:text/css,opml%7Bcolor-scheme:dark%20light%7Dhead%3E*,outline%7Bcolor:CanvasText;display:block;margin:9px%7D'?><opml
-version='2.0'><head><title>Selected XML Web Feeds</title><dateModified>31 Dec 2026 11:20 EST</dateModified><about
-xmlns='https://6t.lt/about'>Atom or RSS feeds and my reasons for adding them to this list. Descriptions are far from comprehensive.</about><docs>https://opml.org/spec2.opml</docs></head><body><outline
+xmlns:meta='https://6t.lt/about'
+version='2.0'><head><meta:uri>https://home.6t.lt/6b0/xml-feeds.opml</meta:uri><title>Selected XML Web Feeds</title><dateModified>31 Dec 2026 11:20 EST</dateModified><meta:about>Atom or RSS feeds and my reasons for adding them to this list. Descriptions are far from comprehensive.</meta:about><docs>https://opml.org/spec2.opml</docs></head><body><outline
 type='rss'
 text='jakearchibald.com'
 xmlUrl='https://jakearchibald.com/posts.rss'/><!--Jake Archibald's writings on web technology are helpful and informative. (Relevant to this webpage, I read his article, <cite>Making XML human-readable without XSLT</cite>.)--><outline

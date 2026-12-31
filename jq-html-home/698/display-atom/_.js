@@ -3,14 +3,18 @@ const main = document.querySelector(":root > body > main");
 function display(feedElement) {
 	try {
 		feedElement.querySelectorAll("[type='html']").forEach(text => {
-			const div = document.createElement("div");
 			const parsed = Document.parseHTMLUnsafe(text.textContent).body;
-			while (parsed.hasChildNodes()) {
-				div.appendChild(parsed.firstChild);
+			while (text.hasChildNodes()) {
+				text.firstChild.remove();
 			}
-			text.replaceChildren(div);
+			while (parsed.hasChildNodes()) {
+				text.appendChild(parsed.firstChild);
+			}
 		});
-		main.replaceChildren(feedElement);
+		while (main.hasChildNodes()) {
+			main.firstChild.remove();
+		}
+		main.appendChild(feedElement);
 		if (location.hash) {
 			document.querySelector(decodeURIComponent(location.hash))?.scrollIntoView();
 		}
