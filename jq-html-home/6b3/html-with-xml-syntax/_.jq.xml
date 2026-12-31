@@ -6,23 +6,23 @@ name='syntax'
 type='radio'
 id='h'
 checked=''/><label
-for='h'>HTML <a
+for='h'>HTML (<a
 href='https://html.spec.whatwg.org/multipage/syntax.html'
-class='naked'>Living Standard</a></label>
+class='naked'>Living Standard</a>)</label>
 <input
 name='syntax'
 type='radio'
 id='x'/><label
-for='x'>XML Syntax for HTML <a
+for='x'>XML Syntax for HTML (<a
 href='https://html.spec.whatwg.org/multipage/xhtml.html'
-class='naked'>Living Standard</a></label>
+class='naked'>Living Standard</a>)</label>
 <input
 name='syntax'
 type='radio'
 id='p'/><label
-for='p'>Polyglot Markup <a
+for='p'>Polyglot Markup (<a
 href='https://www.w3.org/TR/html-polyglot/'
-class='naked'>W3C Note</a></label>
+class='naked'>W3C Note</a>)</label>
 
 <u class='x'>&lt;?xml
 version='1.0'

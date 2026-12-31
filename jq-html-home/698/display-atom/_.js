@@ -1,25 +1,21 @@
 const main = document.querySelector(":root > body > main");
 
 function display(feedElement) {
-	try {
-		feedElement.querySelectorAll("[type='html']").forEach(text => {
-			const parsed = Document.parseHTMLUnsafe(text.textContent).body;
-			while (text.hasChildNodes()) {
-				text.firstChild.remove();
-			}
-			while (parsed.hasChildNodes()) {
-				text.appendChild(parsed.firstChild);
-			}
-		});
-		while (main.hasChildNodes()) {
-			main.firstChild.remove();
+	feedElement.querySelectorAll("[type='html']").forEach(text => {
+		const parsed = new DOMParser().parseFromString(text.textContent, "text/html").body;
+		while (text.hasChildNodes()) {
+			text.firstChild.remove();
 		}
-		main.appendChild(feedElement);
-		if (location.hash) {
-			document.querySelector(decodeURIComponent(location.hash))?.scrollIntoView();
+		while (parsed.hasChildNodes()) {
+			text.appendChild(parsed.firstChild);
 		}
-	} catch (ex) {
-		main.textContent = ex.message;
+	});
+	while (main.hasChildNodes()) {
+		main.firstChild.remove();
+	}
+	main.appendChild(feedElement);
+	if (location.hash) {
+		document.querySelector(decodeURIComponent(location.hash))?.scrollIntoView();
 	}
 }
 
