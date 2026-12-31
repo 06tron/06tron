@@ -1,5 +1,6 @@
 main {
 	font-family: monospace;
+	font-size: large;
 	line-height: 1.5;
 	text-indent: 2rem hanging each-line;
 	white-space: pre-wrap;
@@ -7,6 +8,7 @@ main {
 }
 label {
 	font-family: "Avenir", "Segoe UI", sans-serif;
+	font-size: 1rem;
 	margin-left: 6px;
 }
 u {
