@@ -1,0 +1,33 @@
+main {
+	font-family: monospace;
+	line-height: 1.5;
+	text-indent: 2rem hanging each-line;
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+label {
+	font-family: "Avenir", "Segoe UI", sans-serif;
+	margin-left: 6px;
+}
+u {
+	display: none;
+	text-decoration: none;
+}
+#h:checked ~ u.h {
+	display: inline;
+}
+#p:checked ~ u.p {
+	display: inline;
+}
+#x:checked ~ u.x {
+	display: inline;
+}
+u.h {
+	background-color: #5cb1cd80; /* LightBlue @ A=80 */
+}
+u.x {
+	background-color: #e1020280; /* LightCoral @ A=80 */
+}
+u.p:not(.h, .x) {
+	background-color: #b180b180; /* Thistle @ A=80 */
+}

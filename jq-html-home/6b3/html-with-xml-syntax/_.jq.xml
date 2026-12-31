@@ -1,0 +1,51 @@
+{ name: "HTML with XML Syntax"
+
+, main:
+"<input
+name='syntax'
+type='radio'
+id='h'
+checked=''/><label
+for='h'><a
+href='https://html.spec.whatwg.org/multipage/syntax.html'
+class='naked'>HTML</a></label>
+<input
+name='syntax'
+type='radio'
+id='p'/><label
+for='p'><a
+href='https://www.w3.org/TR/html-polyglot/'
+class='naked'>Polyglot Markup</a></label>
+<input
+name='syntax'
+type='radio'
+id='x'/><label
+for='x'><a
+href='https://html.spec.whatwg.org/multipage/xhtml.html'
+class='naked'>XML Syntax for HTML</a></label>
+
+<u class='x'>&lt;?xml
+version='1.0'
+encoding='utf-8'?></u><u class='h p'>&lt;!DOCTYPE
+html></u>&lt;html<u class='p x'>
+xmlns='http://www.w3.org/1999/xhtml'
+xml:lang='en'</u><u class='h p'>
+lang=</u><u class='p'>'</u><u class='h p'>en</u><u class='p'>'</u>><u class='p x'>&lt;head></u><u class='h p'>&lt;meta
+charset=</u><u class='p'>'</u><u class='h p'>utf-8</u><u class='p'>'/</u><u class='h p'>></u>&lt;title>TITLE&lt;/title><u class='p x'>&lt;/head>&lt;body></u>BODY<u class='p x'>&lt;/body>&lt;/html></u>
+
+<u class='x'>&lt;?xml
+version='1.0'
+encoding='utf-8'?></u><u class='h p'>&lt;!DOCTYPE
+html></u>&lt;html<u class='p x'>
+xmlns='http://www.w3.org/1999/xhtml'
+xml:lang='en'</u><u class='h p'>
+lang=</u><u class='p'>'</u><u class='h p'>en</u><u class='p'>'</u>><u class='p x'>&lt;head></u><u class='h p'>&lt;meta
+charset=</u><u class='p'>'</u><u class='h p'>utf-8</u><u class='p'>'/</u><u class='h p'>></u>&lt;title>TITLE&lt;/title>&lt;meta
+name=<u class='p x'>'</u>color-scheme<u class='p x'>'</u>
+content='dark light'<u class='p x'>/</u>>&lt;meta
+name=<u class='p x'>'</u>viewport<u class='p x'>'</u>
+content='width=device-width'<u class='p x'>/</u>><u class='p x'>&lt;/head>&lt;body></u>&lt;svg<u class='p x'>
+xmlns='http://www.w3.org/2000/svg'</u>
+viewBox=<u class='p x'>'</u>0,0,3,3<u class='p x'>'</u>>&lt;path
+d=<u class='p x'>'</u>M1,0h1v1h1v1h-1v1h-1v-1h-1v-1h1z<u class='p x'>'</u>
+fill=<u class='p x'>'</u>CanvasText<u class='p x'>'</u><u class='h'> </u>/>&lt;/svg><u class='p x'>&lt;/body>&lt;/html></u>" }
