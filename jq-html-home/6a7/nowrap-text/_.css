@@ -10,7 +10,9 @@ body {
 }
 pre {
 	border: var(--box-border-width) solid #7776;
+	overflow-wrap: normal;
 	padding: var(--box-padding-width);
+	-webkit-overflow-scrolling: touch;
 }
 pre.a {
 	max-width: max-content;
