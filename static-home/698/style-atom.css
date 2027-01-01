@@ -36,6 +36,10 @@ icon::before {
 	content: "[icon] ";
 }
 
+logo::before {
+	content: "[logo] ";
+}
+
 id::before {
 	content: "[id] "
 }
@@ -56,6 +60,10 @@ link::after {
 	content: "[" attr(rel) "] " attr(href);
 }
 
+content {
+	color: CanvasText;
+}
+
 h|*[id^="note_"] > h|slot {
 	display: none;
 }
@@ -70,10 +78,6 @@ h|*[id^="note_"]::after {
 h|aside > h|p > h|a:first-child[href*="#note_"]::before {
 	content: counter(note-text) ". ";
 	counter-increment: note-text;
-}
-
-h|div {
-	color: CanvasText;
 }
 
 h|a.naked::after {

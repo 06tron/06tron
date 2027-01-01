@@ -1,4 +1,5 @@
 const main = document.querySelector(":root > body > main");
+const base = document.head.appendChild(document.createElement("base"));
 
 function display(feedElement) {
 	feedElement.querySelectorAll("[type='html']").forEach(text => {
@@ -16,7 +17,7 @@ function display(feedElement) {
 	main.appendChild(feedElement);
 	if (location.hash.length > 1) {
 		const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-		target && target.scrollIntoView();
+		!target || target.scrollIntoView();
 	}
 }
 
@@ -25,6 +26,7 @@ function load(feedURL = "https://home.6t.lt/atom.xml") {
 	req.onload = () => display(req.responseXML.documentElement);
 	req.open("GET", feedURL);
 	req.send();
+	base.href = feedURL;
 }
 
 load(location.search ? decodeURIComponent(location.search.slice(1)) : undefined);
