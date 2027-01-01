@@ -2,7 +2,8 @@
 @namespace h "http://www.w3.org/1999/xhtml";
 @namespace a "https://6t.lt/about";
 
-*, a|* {
+*,
+a|* {
 	display: block;
 }
 
@@ -32,22 +33,39 @@ entry > title {
 	font-weight: bold;
 }
 
+author::before {
+	content: "[author]";
+}
+contributor::before {
+	content: "[contributor]";
+}
+author > *,
+contributor > * {
+	margin-left: 2rem;
+}
+
+source::before {
+	content: "[source]"
+}
+source > * {
+	padding-left: 2rem;
+}
+
 icon::before {
 	content: "[icon] ";
 }
-
 logo::before {
 	content: "[logo] ";
 }
-
 id::before {
 	content: "[id] "
 }
-
+generator::before {
+	content: "[generator] "
+}
 published::before {
 	content: "[published] ";
 }
-
 updated::before {
 	content: "[updated] ";
 }
@@ -87,22 +105,18 @@ h|a.naked::after {
 
 h|pre {
 	background-color: #7f7f7f14;
-	padding: var(--text-margin);
 	display: flex;
 	max-width: calc(100vw - 4 * var(--text-margin));
+	overflow-wrap: normal;
 	overflow-x: auto;
+	padding: var(--text-margin);
 	width: max-content;
+	-webkit-overflow-scrolling: touch;
 }
 h|pre::after {
 	content: "";
-	flex: 0 0 max(0px, 100% + var(--text-margin) - var(--max-feed-width));
-}
-
-h|p:has(> h|code:first-child:last-child) {
-	background-color: #7f7f7f14;
-	max-width: max-content;
-	padding: var(--text-margin);
-	text-indent: 2rem hanging each-line;
+	flex-basis: max(0px, 100% + var(--text-margin) - var(--max-feed-width));
+	flex-shrink: 0;
 }
 
 h|figure {
@@ -111,9 +125,7 @@ h|figure {
 }
 
 a|uri {
-	font-style: italic;
+	font-family: monospace;
+	padding: var(--text-margin);
 	word-break: break-all;
-}
-a|uri::before {
-	content: "\a0▪\a0";
 }

@@ -2,13 +2,20 @@ const main = document.querySelector(":root > body > main");
 const base = document.head.appendChild(document.createElement("base"));
 
 function display(feedElement) {
-	feedElement.querySelectorAll("[type='html']").forEach(text => {
+	feedElement.querySelectorAll("[type=html]").forEach(text => {
 		const parsed = new DOMParser().parseFromString(text.textContent, "text/html").body;
 		while (text.hasChildNodes()) {
 			text.firstChild.remove();
 		}
 		while (parsed.hasChildNodes()) {
 			text.appendChild(parsed.firstChild);
+		}
+	});
+	feedElement.querySelectorAll("[*|href^=\\#]").forEach(link => {
+		for (const attr of link.attributes) {
+			if (attr.localName === "href" && attr.value[0] === "#") {
+				attr.value = location.href.split("#")[0] + attr.value;
+			}
 		}
 	});
 	while (main.hasChildNodes()) {
