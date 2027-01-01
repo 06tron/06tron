@@ -33,11 +33,12 @@ pre.c {
 }
 pre.c::after {
 	content: "";
-	flex: 0 0 max(
+	flex-basis: max(
 		0px,
 		100% + var(--box-border-width) + var(--box-padding-width) - var(--max-text-width)
 	);
+	flex-shrink: 0;
 }
 main {
-	background: linear-gradient(transparent 30px, #F002 30px);
+	background-image: linear-gradient(transparent 30px, #F002 30px);
 }

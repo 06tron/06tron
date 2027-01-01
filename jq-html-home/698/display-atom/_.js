@@ -33,4 +33,4 @@ load(location.search ? decodeURIComponent(location.search.slice(1)) : undefined)
 
 console.log(`Call 'load' to display another feed. Example:
 load("https://home.6t.lt/677/test-internal-entity.atom")
-The specified resource should be XML with a CORS policy allowing [${origin}].`);
+The specified resource should be XML with a CORS policy allowing ${JSON.stringify(origin)}.`);
