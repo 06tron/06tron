@@ -14,8 +14,9 @@ function display(feedElement) {
 		main.firstChild.remove();
 	}
 	main.appendChild(feedElement);
-	if (location.hash) {
-		document.querySelector(decodeURIComponent(location.hash))?.scrollIntoView();
+	if (location.hash.length > 1) {
+		const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+		target && target.scrollIntoView();
 	}
 }
 

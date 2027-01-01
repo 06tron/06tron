@@ -26,7 +26,8 @@ function newDefinition(dl, term) {
 
 // propertyNames: (rule: CSSStyleRule) => string[]
 function propertyNames(rule) {
-	return rule.cssText.match(/(?<=[{;]\s*)[a-z-]+(?=:)/g);
+	const body = rule.cssText.split("{")[1];
+	return body.match(/[a-z-]+(?=:)/g);
 	// Array.from(rule.style) doesn't include shorthand properties
 }
 
